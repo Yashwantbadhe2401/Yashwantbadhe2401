@@ -228,7 +228,14 @@ flowchart TD
 ## 🤝 Let's Connect
 
 > 📬 **Open to backend roles, freelance projects and system design challenges.**
-> Email me at [yashwantbadhe68@gmail.com](mailto:yashwantbadhe68@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/yashwant-badhe-a34788235).
+
+<p align="center">
+  <a href="mailto:yashwantbadhe68@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email me"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/yashwant-badhe-a34788235"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="Connect on LinkedIn"/></a>
+</p>
+
+<p align="center"><b>📧 Email me</b> &nbsp;•&nbsp; <b>💼 Connect on LinkedIn</b></p>
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
