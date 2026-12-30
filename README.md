@@ -1,36 +1,46 @@
-<!-- Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Yashwant%20Badhe&fontSize=45&fontAlignY=35&animation=fadeIn" />
-</p>
-
-<h3 align="center">🚀 Backend Engineer | FastAPI | System Design Enthusiast</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;FastAPI+%7C+Python+%7C+SQLAlchemy;Kafka+%7C+Redis+%7C+Microservices;Turning+Legacy+Code+into+Clean+Architecture" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Yashwant%20Badhe&fontSize=45&fontAlignY=35&animation=fadeIn" alt="Yashwant Badhe" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yashwant-badhe-a34788235"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:yashwantbadhe68@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://instagram.com/yashwant_badhe_patil"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;FastAPI+%7C+SQLAlchemy+%7C+SQL;Kafka+%7C+Redis+%7C+Microservices;AI+%26+Automation+Enthusiast;Turning+Legacy+Code+into+Clean+Architecture" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Yashwantbadhe2401&label=Profile+Views&color=36BCF7&style=flat" />
-  <img src="https://img.shields.io/github/followers/Yashwantbadhe2401?label=Followers&style=social" />
+  <a href="https://www.linkedin.com/in/yashwant-badhe-a34788235"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:yashwantbadhe68@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://instagram.com/yashwant_badhe_patil"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yashwantbadhe2401&label=Profile+Views&color=36BCF7&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Yashwantbadhe2401?label=Followers&style=social" alt="Followers" />
+</p>
+
+<p align="center">
+  <a href="#-about-me">About</a> •
+  <a href="#-tech-stack">Tech Stack</a> •
+  <a href="#-projects">Projects</a> •
+  <a href="#-system-design">System Design</a> •
+  <a href="#-github-analytics">Analytics</a> •
+  <a href="#-lets-connect">Connect</a>
 </p>
 
 ---
 
 ## 💫 About Me
 
-```yaml
-currently_working_on: "Scalable backend systems for rider operations & analytics platforms"
-tech_stack: "Python · FastAPI · SQLAlchemy"
-learning: "System Design · Kafka · Redis · Microservices Architecture"
-open_to_collaborate: "Backend APIs · Distributed systems · Open-source Python/FastAPI"
-ask_me_about: "Python · FastAPI · REST APIs · SQL · Kafka basics · .NET → Python migrations"
-fun_fact: "I love turning tangled legacy systems into clean, modern architectures 🚀"
+```python
+class YashwantBadhe:
+    role = "Python Backend Developer"
+    building = "Scalable backends for rider operations & analytics"
+    stack = ["Python", "FastAPI", "SQLAlchemy", "SQL"]
+    learning = ["System Design", "Kafka", "Redis", "Microservices"]
+    ask_me_about = ["REST APIs", ".NET → Python migrations"]
+    open_to = ["Backend roles", "Freelance projects", "Open source"]
+
+    def motto(self) -> str:
+        return "Turn tangled legacy systems into clean architecture 🚀"
 ```
 
 ---
@@ -38,16 +48,16 @@ fun_fact: "I love turning tangled legacy systems into clean, modern architecture
 ## 🧠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,redis,kafka,docker,kubernetes,aws,nginx,git,github,linux,react,nodejs,javascript" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,aws,nginx,jenkins,git,github,linux,react,nodejs,ts&perline=9" alt="Tech stack icons" />
 </p>
 
 <details>
-<summary><b>✨ Full Tech Arsenal (click to expand)</b></summary>
+<summary><b>✨ Full tech arsenal (click to expand)</b></summary>
 <br>
 
 | Category | Stack |
 |---|---|
-| **Languages** | Python, Java, C, C++, JavaScript |
+| **Languages** | Python, Java, C, C++, JavaScript, TypeScript |
 | **Backend** | FastAPI, Express, Node.js |
 | **Databases** | MySQL, PostgreSQL, MongoDB, SQL Server, Redis |
 | **DevOps & Cloud** | Docker, Kubernetes, AWS, Jenkins, Nginx |
@@ -59,18 +69,16 @@ fun_fact: "I love turning tangled legacy systems into clean, modern architecture
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 <p align="center">
-  <a href="https://github.com/Yashwantbadhe2401/FarmFusion">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=FarmFusion&theme=radical" />
-  </a>
-  <a href="https://github.com/Yashwantbadhe2401/mern-chat-app-master">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=mern-chat-app-master&theme=radical" />
-  </a>
+  <a href="https://github.com/Yashwantbadhe2401/FASTAPI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=FASTAPI&theme=radical" alt="FASTAPI"/></a>
+  <a href="https://github.com/Yashwantbadhe2401/FARMFUSION"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=FARMFUSION&theme=radical" alt="FarmFusion"/></a>
 </p>
-
-<p align="center"><i>More projects focus on scalable APIs, FastAPI microservices, SQL optimization & real-time systems</i></p>
+<p align="center">
+  <a href="https://github.com/Yashwantbadhe2401/Customer_support_ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=Customer_support_ai&theme=radical" alt="Customer Support AI"/></a>
+  <a href="https://github.com/Yashwantbadhe2401/Naukri-auto-apply"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Yashwantbadhe2401&repo=Naukri-auto-apply&theme=radical" alt="Naukri Auto Apply"/></a>
+</p>
 
 <details>
 <summary><b>🚖 Rider Operations & Analytics Platform</b></summary>
@@ -78,20 +86,20 @@ fun_fact: "I love turning tangled legacy systems into clean, modern architecture
 
 **Role:** Backend Engineer (Python / FastAPI)
 
-**Problem:** Legacy synchronous APIs caused slow rider onboarding, tight coupling, and poor analytics scalability.
+**Problem:** Legacy synchronous APIs caused slow rider onboarding, tight coupling and poor analytics scalability.
 
-**Solution:**
-- Designed FastAPI-based async APIs
-- Introduced Kafka event-driven architecture
-- Implemented Redis caching to reduce DB load
+**Solution**
+- Designed async APIs with FastAPI
+- Introduced a Kafka event-driven architecture
+- Added Redis caching to reduce database load
 - Migrated legacy .NET components to Python
 
-**Impact:**
+**Impact**
 - ⬆️ API response time improved by **~40%**
-- ⬇️ DB read load reduced by **~50%** via caching
-- 📊 Enabled real-time analytics & event replay
+- ⬇️ Database read load reduced by **~50%**
+- 📊 Enabled real-time analytics and event replay
 
-**Tech:** `Python` `FastAPI` `Kafka` `Redis` `SQL Server` `PostgreSQL` `Docker`
+`Python` `FastAPI` `Kafka` `Redis` `SQL Server` `PostgreSQL` `Docker`
 
 </details>
 
@@ -99,128 +107,47 @@ fun_fact: "I love turning tangled legacy systems into clean, modern architecture
 <summary><b>💬 Real-Time Chat & Notification System</b></summary>
 <br>
 
-**Role:** Backend Developer
-
-- Built async WebSocket-based chat using Tornado / FastAPI
-- Implemented background notifications via Kafka
-- Designed scalable message persistence layer
-
-**Key Skills:** Async IO, event streaming, real-time systems
+- Built async WebSocket chat using Tornado / FastAPI
+- Implemented background notifications with Kafka
+- Designed a scalable message persistence layer
 
 </details>
 
 <details>
-<summary><b>🛒 Full-Stack E-Commerce Backend</b></summary>
+<summary><b>🛒 E-Commerce Backend</b></summary>
 <br>
 
-**Role:** Backend & API Engineer
-
 - Secure JWT-based authentication
-- Cart, order, and payment workflows
+- Cart, order and payment workflows
 - Role-based access (Admin / User / Vendor)
-
-**Key Skills:** REST APIs, SQL optimization, authentication
 
 </details>
 
 ---
 
-## 🧩 System Design — Rider Operations (Event-Driven Architecture)
+## 🧩 System Design
 
-```text
-┌──────────────┐
-│ Rider / Web  │
-│  Mobile App  │
-└──────┬───────┘
-       │ REST / JWT
-┌──────▼───────┐
-│  FastAPI     │  Async APIs
-│  API Layer   │  Validation
-└──────┬───────┘
-       │ Events
-┌──────▼───────┐
-│    Kafka     │  Topics
-│ Event Stream │  (rider, order,
-└──────┬───────┘   analytics)
-       │
-┌──────▼──────────────┐
-│  Consumer Services  │
-│  (Async Workers)    │
-└───┬───────────┬─────┘
-    │           │
-┌───▼───┐   ┌───▼─────────┐
-│ Redis │   │  SQL DBs     │
-│ Cache │   │ Ops + Reports│
-└───────┘   └──────────────┘
-       │
-┌──────▼────────┐
-│ Analytics &   │
-│ Monitoring    │
-│ (Dashboards)  │
-└───────────────┘
+**Rider Operations: event-driven architecture**
+
+```mermaid
+flowchart TD
+    A[📱 Rider Web / Mobile App] -->|REST + JWT| B[⚡ FastAPI Layer]
+    B -->|Events| C[(🧵 Kafka Topics)]
+    C --> D[⚙️ Async Consumer Services]
+    D --> E[(🔴 Redis Cache)]
+    D --> F[(🗄️ SQL: Ops + Reports)]
+    F --> G[📊 Analytics & Monitoring]
 ```
 
 <details>
-<summary><b>🔍 What this diagram demonstrates</b></summary>
+<summary><b>🔍 Design decisions</b></summary>
 <br>
 
-- Clear **request → event → processing → analytics** flow
-- Non-blocking APIs using **FastAPI async**
-- Loose coupling via **Kafka topics**
-- **Redis** for hot data & performance
-- **SQL databases** for transactional + reporting workloads
-
-</details>
-
----
-
-## ⚡ Performance & Scalability Snapshot
-
-<details>
-<summary><b>📊 Click to expand production-oriented metrics</b></summary>
-<br>
-
-> *Representative metrics based on real backend workloads & best practices*
-
-**🚀 API Layer (FastAPI)**
-| Metric | Value |
-|---|---|
-| Throughput | ~1,200–2,000 req/min per instance |
-| Latency (P95) | 80–120 ms |
-| Concurrency | Async endpoints with background tasks |
-| Workers | Uvicorn + Gunicorn (4–8 workers/instance) |
-
-**🧵 Kafka Event Processing**
-| Metric | Value |
-|---|---|
-| Topics | rider-registration, order-status, delivery-events, analytics-events |
-| Consumers | 3–6 per topic (horizontal scaling) |
-| Processing Rate | ~5k–10k events/min |
-| Failure Handling | Retry + DLQ pattern |
-| Event Replay | Supported for analytics rebuilds |
-
-**⚡ Redis Caching**
-| Metric | Value |
-|---|---|
-| Use Cases | Hot rider data, order lookups, rate limiting |
-| Cache Hit Ratio | ~85–92% |
-| Latency | <5 ms |
-| TTL Strategy | Dynamic (30s–5 min) |
-
-**🗄️ Databases (SQL)**
-| Metric | Value |
-|---|---|
-| Transactional DB | SQL Server / PostgreSQL |
-| Query Optimization | Indexed queries + stored procedures |
-| Avg Query Time | 10–40 ms |
-| Analytics Queries | Async / read replicas |
-
-**📈 Reliability & Scale**
-- Uptime target: **99.9%**
-- Observability: logs + metrics + dashboards
-- Backpressure handling via Kafka consumer lag monitoring
-- Stateless FastAPI services, horizontal scaling via containers
-- Kubernetes-ready deployment
+- **Async FastAPI** keeps request handling non-blocking
+- **Kafka topics** decouple services and allow event replay
+- **Retry + dead-letter queue** handles failed messages
+- **Redis** serves hot data
+- **SQL databases** handle transactions and reporting
 
 </details>
 
@@ -229,51 +156,34 @@ fun_fact: "I love turning tangled legacy systems into clean, modern architecture
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yashwantbadhe2401&show_icons=true&theme=radical" height="180"/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Yashwantbadhe2401&theme=radical" height="180"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Yashwantbadhe2401&show_icons=true&theme=radical" alt="GitHub stats"/>
+  <img height="180" src="https://streak-stats.demolab.com/?user=Yashwantbadhe2401&theme=radical" alt="Streak stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashwantbadhe2401&layout=compact&theme=radical" height="160"/>
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yashwantbadhe2401&layout=compact&theme=radical" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashwantbadhe2401&theme=redical&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yashwantbadhe2401&theme=redical&hide_border=true" alt="Activity graph"/>
 </p>
 
----
-
-## 🏆 Achievements
+### 🐍 Watch the snake eat my contributions
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Yashwantbadhe2401&theme=radical&margin-w=12" />
-</p>
-
----
-
-## ✍️ Developer Wisdom
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashwantbadhe2401/Yashwantbadhe2401/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Yashwantbadhe2401/Yashwantbadhe2401/output/snake.svg" alt="Contribution snake animation" />
+  </picture>
 </p>
 
 ---
 
-## 🎯 What I Bring to a Team
+## 🤝 Let's Connect
 
-- Strong **system design & scalability thinking**
-- Clean, maintainable backend architectures
-- Experience modernizing legacy systems
-- Ownership mindset from API → DB → deployment
-
-> 📬 **Open to backend roles, freelance projects & system design challenges**
-
----
+> 📬 **Open to backend roles, freelance projects and system design challenges.**
+> Email me at [yashwantbadhe68@gmail.com](mailto:yashwantbadhe68@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/yashwant-badhe-a34788235).
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Yashwantbadhe2401&icon=2&color=12" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
 </p>
