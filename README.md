@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yashwant-badhe-a34788235"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:yashwantbadhe68@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://github.com/Yashwantbadhe2401/Yashwantbadhe2401/blob/main/Yashwant_Badhe_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
   <a href="https://instagram.com/yashwant_badhe_patil"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
@@ -19,6 +20,8 @@
 
 <p align="center">
   <a href="#-about-me">About</a> •
+  <a href="#-experience">Experience</a> •
+  <a href="#-education">Education</a> •
   <a href="#-tech-stack">Tech Stack</a> •
   <a href="#-projects">Projects</a> •
   <a href="#-system-design">System Design</a> •
@@ -45,6 +48,51 @@ class YashwantBadhe:
 
 ---
 
+## 💼 Experience
+
+**Junior Software Developer · KisanKonnect Safe Food Pvt Ltd** · Aug 2024 – Present
+- Own backend services and internal tools supporting **75K+ daily transactions**
+- Built a Kafka event system that cut synchronous API load by **40%**
+- Developed **30+ FastAPI REST APIs** and migrated .NET services, improving API performance by **40%**
+- Built an AI customer support chatbot with LangChain, OpenAI API, RAG and FAISS
+- Improved data access efficiency by **30%** through database design and SQL tuning
+
+**Summer Intern · Celebal Technologies Pvt Ltd** · Jun 2024 – Aug 2024
+- Built **20+ reusable React components** and improved responsiveness by **25%**
+
+---
+
+## 🎓 Education
+
+| Qualification | Institute | Score | Year |
+|---|---|---|---|
+| B.Tech | Sanjivani College of Engineering, Kopargaon | 7.1 CGPA | 2025 |
+| HSC | Shreeganesh Junior College, Korahale | 77.17% | 2021 |
+| SSC | Gautam Public School, Gautamnagar | 72.60% | 2019 |
+
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br>
+
+- Career Essentials in Data Analysis (Microsoft & LinkedIn)
+- AWS Academy Cloud Foundations
+- Java Full Stack (Wipro)
+- HTML, CSS, JavaScript, React (Udemy)
+- Database Management: SQL & MongoDB (Infosys Springboard)
+
+</details>
+
+<details>
+<summary><b>🏅 Beyond Code</b></summary>
+<br>
+
+- 🏀 First place, Inter-Department Basketball (Varchasva 2024)
+- 📄 Paper presentation on Digital Load Balancing using Fuzzy-Based Techniques, Panimalar College of Engineering
+
+</details>
+
+---
+
 ## 🧠 Tech Stack
 
 <p align="center">
@@ -58,11 +106,12 @@ class YashwantBadhe:
 | Category | Stack |
 |---|---|
 | **Languages** | Python, Java, C, C++, JavaScript, TypeScript |
-| **Backend** | FastAPI, Express, Node.js |
+| **Backend** | FastAPI, Flask, Tornado, SQLAlchemy, Pydantic, Express, Node.js |
 | **Databases** | MySQL, PostgreSQL, MongoDB, SQL Server, Redis |
 | **DevOps & Cloud** | Docker, Kubernetes, AWS, Jenkins, Nginx |
 | **Frontend** | React, Angular, Next.js, HTML, CSS, Bootstrap |
-| **Data & AI** | Pandas, NumPy, Matplotlib, TensorFlow, scikit-learn |
+| **Generative AI** | LangChain, LangGraph, OpenAI API, RAG, Prompt Engineering, FAISS, ChromaDB |
+| **Data & ML** | Pandas, NumPy, Matplotlib, TensorFlow, scikit-learn |
 | **Tools** | Postman, Swagger, Jira, GitHub Actions, GitLab CI |
 
 </details>
@@ -91,15 +140,14 @@ class YashwantBadhe:
 **Solution**
 - Designed async APIs with FastAPI
 - Introduced a Kafka event-driven architecture
-- Added Redis caching to reduce database load
 - Migrated legacy .NET components to Python
 
 **Impact**
 - ⬆️ API response time improved by **~40%**
-- ⬇️ Database read load reduced by **~50%**
+- ⬇️ Synchronous API load reduced by **40%**
 - 📊 Enabled real-time analytics and event replay
 
-`Python` `FastAPI` `Kafka` `Redis` `SQL Server` `PostgreSQL` `Docker`
+`Python` `FastAPI` `Kafka` `SQL Server` `PostgreSQL` `Docker`
 
 </details>
 
@@ -134,7 +182,6 @@ flowchart TD
     A[📱 Rider Web / Mobile App] -->|REST + JWT| B[⚡ FastAPI Layer]
     B -->|Events| C[(🧵 Kafka Topics)]
     C --> D[⚙️ Async Consumer Services]
-    D --> E[(🔴 Redis Cache)]
     D --> F[(🗄️ SQL: Ops + Reports)]
     F --> G[📊 Analytics & Monitoring]
 ```
@@ -146,7 +193,6 @@ flowchart TD
 - **Async FastAPI** keeps request handling non-blocking
 - **Kafka topics** decouple services and allow event replay
 - **Retry + dead-letter queue** handles failed messages
-- **Redis** serves hot data
 - **SQL databases** handle transactions and reporting
 
 </details>
